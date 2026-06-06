@@ -1,0 +1,103 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/balar_ku1rb7l/OneDrive/Documents/Quality_throught/Demux/demux_1to8/demux_1to8_using_demux_1to4_and_demux_1to2
+T_opt
+!s110 1780729206
+V2nO5C9On6?9fdJK3ENYmM3
+04 2 4 work tb fast 0
+=1-38d57a30ae5d-6a23c576-f3-22bc
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.6d;65
+vdemux_1to2
+Z2 !s110 1780729205
+!i10b 1
+!s100 N7l8oFB::dZiCoX5PGBb80
+I>a;_AI]9RDjUX[=2d79Rf2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1780721943
+8demux_1to2.v
+Fdemux_1to2.v
+L0 1
+Z4 OL;L;10.6d;65
+r1
+!s85 0
+31
+Z5 !s108 1780729205.000000
+Z6 !s107 demux_1to4.v|demux_1to2.v|demux_1to8.v|demux_1to8_tb.v|
+Z7 !s90 -reportprogress|300|demux_1to8_tb.v|
+!i113 0
+Z8 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vdemux_1to4
+R2
+!i10b 1
+!s100 OlH3Ik@Aj:=i9GQoV`czF1
+I1hADnZ91@Vi6OnZh0G8@S0
+R3
+R0
+w1780729088
+8demux_1to4.v
+Fdemux_1to4.v
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R1
+vdemux_1to8
+R2
+!i10b 1
+!s100 RN=OUC<f3kfQgJHKAIiVh1
+IT7@Cd0X7]F3T@A1zS;EhQ1
+R3
+R0
+w1780729150
+8demux_1to8.v
+Fdemux_1to8.v
+L0 4
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R1
+vtb
+R2
+!i10b 1
+!s100 <1jkU5iLoAX[0z=A92`fO2
+IeUJmTQ7_gXVe^[=Idif8E2
+R3
+R0
+w1780726563
+8demux_1to8_tb.v
+Fdemux_1to8_tb.v
+L0 3
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R1
